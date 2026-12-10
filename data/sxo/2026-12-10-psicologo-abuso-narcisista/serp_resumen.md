@@ -24,4 +24,4 @@ Página 2: Doctoralia (España, Barcelona, Bilbao, Santiago, Esplugues, Alcobend
 hugofilippe.com fuera de los 18 primeros orgánicos en móvil.
 
 ## Consenso
-Directorios 4/8 en escritorio y 11/18 en móvil; landings de psicólogo individual 4/8 en escritorio y 0/18 en móvil. Intención transaccional-local.
+Escritorio: 5/8 landings de psicólogo individual (una de México, incluida hugofilippe.com), 2/8 directorios y 1/8 curso. Móvil (18 resultados): 13 directorios (Doctoralia y Top Doctors), 3 vídeos, 1 artículo y 1 curso; ninguna landing individual. Intención transaccional-local.
