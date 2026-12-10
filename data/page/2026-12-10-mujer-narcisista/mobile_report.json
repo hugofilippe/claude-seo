@@ -1,0 +1,185 @@
+{
+ "status": 200,
+ "loadMs": 2426,
+ "device": "iPhone 13",
+ "overlays": [],
+ "targets": {
+  "docHeight": 54931,
+  "vw": 390,
+  "vh": 664,
+  "horizontalOverflow": false,
+  "out": [
+   {
+    "href": "/psicologo-abuso-narcisista/",
+    "text": "ABUSO NARCISISTA",
+    "inMenuOrFooter": true,
+    "visible": false,
+    "y": 0,
+    "w": 0,
+    "h": 0,
+    "img": null
+   },
+   {
+    "href": "/test-de-narcisismo/",
+    "text": "Test de Narcisismo",
+    "inMenuOrFooter": true,
+    "visible": false,
+    "y": 0,
+    "w": 0,
+    "h": 0,
+    "img": null
+   },
+   {
+    "href": "/psicologo-abuso-narcisista/",
+    "text": "ABUSO NARCISISTA",
+    "inMenuOrFooter": true,
+    "visible": false,
+    "y": 0,
+    "w": 0,
+    "h": 0,
+    "img": null
+   },
+   {
+    "href": "/test-de-narcisismo/",
+    "text": "Test de Narcisismo",
+    "inMenuOrFooter": true,
+    "visible": false,
+    "y": 0,
+    "w": 0,
+    "h": 0,
+    "img": null
+   },
+   {
+    "href": "/psicologo-abuso-narcisista/",
+    "text": "Reserva tu consulta gratuita de 15 min",
+    "inMenuOrFooter": false,
+    "visible": true,
+    "y": 2030,
+    "w": 285,
+    "h": 49,
+    "img": null
+   },
+   {
+    "href": "/test-de-narcisismo/?utm_source=post-mujer-narcisista&utm_medium=banner1&utm_campaign=test-narcisismo",
+    "text": "",
+    "inMenuOrFooter": false,
+    "visible": true,
+    "y": 3559,
+    "w": 340,
+    "h": 450,
+    "img": {
+     "src": ".w3.org/2000/svg'%20viewBox='0%200%20340%20450'%3E%3C/svg%3E",
+     "loaded": true,
+     "natural": [
+      113,
+      150
+     ]
+    }
+   },
+   {
+    "href": "/psicologo-abuso-narcisista/",
+    "text": "Quiero hablar de lo que viví",
+    "inMenuOrFooter": false,
+    "visible": true,
+    "y": 8325,
+    "w": 252,
+    "h": 84,
+    "img": null
+   },
+   {
+    "href": "/test-de-narcisismo/?utm_source=post-mujer-narcisista&utm_medium=banner3&utm_campaign=test-narcisismo",
+    "text": "",
+    "inMenuOrFooter": false,
+    "visible": true,
+    "y": 17696,
+    "w": 350,
+    "h": 140,
+    "img": {
+     "src": "w3.org/2000/svg'%20viewBox='0%200%201000%20400'%3E%3C/svg%3E",
+     "loaded": true,
+     "natural": [
+      300,
+      120
+     ]
+    }
+   },
+   {
+    "href": "/psicologo-abuso-narcisista/",
+    "text": "consulta online, con un psicólogo especialista en abuso narcisista →",
+    "inMenuOrFooter": false,
+    "visible": true,
+    "y": 24607,
+    "w": 246,
+    "h": 75,
+    "img": null
+   },
+   {
+    "href": "/test-de-narcisismo/",
+    "text": "",
+    "inMenuOrFooter": false,
+    "visible": true,
+    "y": 29729,
+    "w": 349,
+    "h": 140,
+    "img": {
+     "src": "w3.org/2000/svg'%20viewBox='0%200%201000%20400'%3E%3C/svg%3E",
+     "loaded": true,
+     "natural": [
+      300,
+      120
+     ]
+    }
+   },
+   {
+    "href": "/psicologo-abuso-narcisista/",
+    "text": "Especialista en Abuso Narcisista",
+    "inMenuOrFooter": true,
+    "visible": true,
+    "y": 54389,
+    "w": 237,
+    "h": 19,
+    "img": null
+   }
+  ]
+ },
+ "imgsAfter": [
+  {
+   "src": ".w3.org/2000/svg'%20viewBox='0%200%20340%20450'%3E%3C/svg%3E",
+   "loaded": true,
+   "natural": [
+    113,
+    150
+   ],
+   "shown": [
+    340,
+    450
+   ]
+  },
+  {
+   "src": "w3.org/2000/svg'%20viewBox='0%200%201000%20400'%3E%3C/svg%3E",
+   "loaded": true,
+   "natural": [
+    300,
+    120
+   ],
+   "shown": [
+    350,
+    140
+   ]
+  },
+  {
+   "src": "w3.org/2000/svg'%20viewBox='0%200%201000%20400'%3E%3C/svg%3E",
+   "loaded": true,
+   "natural": [
+    300,
+    120
+   ],
+   "shown": [
+    349,
+    140
+   ]
+  }
+ ],
+ "consoleErrors": [],
+ "failedRequests": []
+}

@@ -1,0 +1,99 @@
+{
+ "log": [
+  {
+   "consent": "aceptar"
+  }
+ ],
+ "overlays": [
+  {
+   "id": "cmplz-cookiebanner-1-optin",
+   "cls": "cmplz-cookiebanner banner-1 bottom-right-view-preferences optin cmplz-bottom-rig",
+   "box": [
+    0,
+    236,
+    390,
+    428
+   ],
+   "coverPct": 64,
+   "text": "Para optimizar el funcionamiento de la web, se utilizan cookies para almacenar y/o acceder a la información del dispositivo, procesando algunos datos del usuari",
+   "firstSeen": "tras primer toque"
+  }
+ ],
+ "targets": [
+  {
+   "href": "/psicologo-abuso-narcisista/",
+   "text": "Reserva tu consulta gratuita de 15 min",
+   "menu": false,
+   "w": 285,
+   "h": 49,
+   "yDoc": 2030,
+   "clickable": false,
+   "coveredBy": "",
+   "img": null
+  },
+  {
+   "href": "/test-de-narcisismo/?utm_source=post-mujer-narcisista&utm_medium=banner1&utm_campaign=test-narcisismo",
+   "text": "",
+   "menu": false,
+   "w": 340,
+   "h": 453,
+   "yDoc": 3559,
+   "clickable": true,
+   "coveredBy": null,
+   "img": {
+    "loaded": true,
+    "cls": "uag-image-8776 entered lazyloaded"
+   }
+  },
+  {
+   "href": "/psicologo-abuso-narcisista/",
+   "text": "Quiero hablar de lo que viví",
+   "menu": false,
+   "w": 252,
+   "h": 84,
+   "yDoc": 8327,
+   "clickable": true,
+   "coveredBy": null,
+   "img": null
+  },
+  {
+   "href": "/test-de-narcisismo/?utm_source=post-mujer-narcisista&utm_medium=banner3&utm_campaign=test-narcisismo",
+   "text": "",
+   "menu": false,
+   "w": 350,
+   "h": 140,
+   "yDoc": 17698,
+   "clickable": true,
+   "coveredBy": null,
+   "img": {
+    "loaded": true,
+    "cls": "uag-image-8777 entered lazyloaded"
+   }
+  },
+  {
+   "href": "/psicologo-abuso-narcisista/",
+   "text": "consulta online, con un psicólogo especialista en abuso narcisista →",
+   "menu": false,
+   "w": 246,
+   "h": 75,
+   "yDoc": 24610,
+   "clickable": true,
+   "coveredBy": null,
+   "img": null
+  },
+  {
+   "href": "/test-de-narcisismo/",
+   "text": "",
+   "menu": false,
+   "w": 349,
+   "h": 140,
+   "yDoc": 29732,
+   "clickable": true,
+   "coveredBy": null,
+   "img": {
+    "loaded": true,
+    "cls": "uag-image-8795 entered lazyloaded"
+   }
+  }
+ ]
+}

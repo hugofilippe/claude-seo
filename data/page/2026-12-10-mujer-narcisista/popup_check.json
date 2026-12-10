@@ -1,0 +1,76 @@
+{
+ "timeline": [
+  {
+   "when": "primer toque",
+   "id": "cmplz-cookiebanner-1-optin",
+   "cls": "cmplz-cookiebanner banner-1 bottom-right-view-preferences optin cmplz-bottom-rig",
+   "box": [
+    0,
+    236,
+    390,
+    428
+   ],
+   "text": "Para optimizar el funcionamiento de la web, se utilizan cookies para almacenar y/o acceder a la información del dispositivo, procesando algunos datos del usuario que me permiten ofrecer mejores servic"
+  }
+ ],
+ "iframes": [
+  {
+   "src": "https://mentedinamica.substack.com/embed",
+   "lazy": "pendiente",
+   "box": [
+    302,
+    320
+   ],
+   "y": 2190
+  },
+  {
+   "src": "https://mentedinamica.substack.com/embed",
+   "lazy": "pendiente",
+   "box": [
+    330,
+    320
+   ],
+   "y": 24747
+  },
+  {
+   "src": "https://mentedinamica.substack.com/embed",
+   "lazy": "pendiente",
+   "box": [
+    349,
+    320
+   ],
+   "y": 29919
+  }
+ ],
+ "ml": {
+  "mlDefined": "function",
+  "mlForms": 0
+ },
+ "net": [
+  "OK https://assets.mailerlite.com/js/universal.js",
+  "OK https://assets.mailerlite.com/css/universal.css",
+  "OK https://mentedinamica.substack.com/embed",
+  "OK https://assets.mailerlite.com/jsonp/134318/forms?callback=ml.fn.renderPopupsAndPromotions",
+  "FAIL https://substackcdn.com/bundle/static/js/lib-react.3a29f3f005.js net::ERR_TUNNEL_CONNECTION_FAILED",
+  "FAIL https://substackcdn.com/bundle/static/js/lib-router.13ee5f05c6.js net::ERR_TUNNEL_CONNECTION_FAILED",
+  "OK https://mentedinamica.substack.com/bundle/theme/main.4dc95e8826e8061b2c2a.css",
+  "FAIL https://substackcdn.com/bundle/static/js/f.dd280215e1.js net::ERR_TUNNEL_CONNECTION_FAILED",
+  "OK https://mentedinamica.substack.com/bundle/theme/color_links.8d9bbe9d371f61d1d408.css",
+  "OK https://mentedinamica.substack.com/_font/s/spectral/v13/rnCr-xNNww_2s0amA9M5knjsS_ul.woff2",
+  "FAIL https://substackcdn.com/bundle/static/js/7.8095f1e6a7.js net::ERR_TUNNEL_CONNECTION_FAILED",
+  "FAIL https://substackcdn.com/bundle/static/js/s.0e33ad83b4.js net::ERR_TUNNEL_CONNECTION_FAILED",
+  "FAIL https://substackcdn.com/bundle/static/css/e.8a20fa6ea6.css net::ERR_TUNNEL_CONNECTION_FAILED",
+  "FAIL https://substackcdn.com/bundle/static/js/cw.7356bd64f4.js net::ERR_TUNNEL_CONNECTION_FAILED",
+  "FAIL https://substackcdn.com/bundle/static/js/8.3dddd8fcb6.js net::ERR_TUNNEL_CONNECTION_FAILED",
+  "FAIL https://substackcdn.com/bundle/static/js/ek.aebcba8204.js net::ERR_TUNNEL_CONNECTION_FAILED",
+  "FAIL https://substackcdn.com/bundle/static/js/wb6.4cf7d89979.js net::ERR_TUNNEL_CONNECTION_FAILED",
+  "FAIL https://substackcdn.com/bundle/static/js/hl.3fec285100.js net::ERR_TUNNEL_CONNECTION_FAILED",
+  "FAIL https://substackcdn.com/bundle/static/css/fk.c7f153ca44.css net::ERR_TUNNEL_CONNECTION_FAILED",
+  "FAIL https://substackcdn.com/bundle/static/js/z.3b04cddfdd.js net::ERR_TUNNEL_CONNECTION_FAILED",
+  "FAIL https://substackcdn.com/bundle/static/js/6.248c84c36a.js net::ERR_TUNNEL_CONNECTION_FAILED",
+  "FAIL https://substackcdn.com/bundle/static/css/zi.007b7f4cbb.css net::ERR_TUNNEL_CONNECTION_FAILED",
+  "FAIL https://substackcdn.com/bundle/static/js/zz.66d57f65f7.js net::ERR_TUNNEL_CONNECTION_FAILED",
+  "FAIL https://substackcdn.com/bundle/static/css/r1.8c3c3dc2ad.css net::ERR_TUNNEL_CONNECTION_FAILED",
+  "FAIL https://substackcdn.com/bundle/static/css/qt.705c90df30.css net::ERR_TUNNEL_CONNECTION_FAILED"
+ ]
+}
