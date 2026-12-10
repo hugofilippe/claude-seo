@@ -1,0 +1,241 @@
+[
+ {
+  "n": 1,
+  "tipo": "FlowFormMultipleChoiceType",
+  "texto": "Por favor, indique en quién quiere comprobar la presencia de rasgos de narcisismo:",
+  "opciones": [
+   "En mí mismo/a",
+   "Mi pareja/cónyuge actual",
+   "Ex-pareja",
+   "Un familiar",
+   "Para un amigo(a) o compañero(a)",
+   "Otro caso "
+  ],
+  "obligatoria": false
+ },
+ {
+  "n": 2,
+  "tipo": "FlowFormMultipleChoiceType",
+  "texto": "Tiende a destacar sus logros, cualidades o experiencias para transmitir una buena impresión de éxito o valor personal.",
+  "opciones": [
+   "Siempre",
+   "Frecuentemente",
+   "A veces",
+   "Rara vez",
+   "Nunca"
+  ],
+  "obligatoria": true
+ },
+ {
+  "n": 3,
+  "tipo": "FlowFormMultipleChoiceType",
+  "texto": "Suele esperar un trato preferente o condiciones especiales en comparación con los demás.",
+  "opciones": [
+   "Siempre",
+   "Frecuentemente",
+   "A veces",
+   "Rara vez",
+   "Nunca"
+  ],
+  "obligatoria": true
+ },
+ {
+  "n": 4,
+  "tipo": "FlowFormMultipleChoiceType",
+  "texto": "Busca reconocimiento o atención, para sentirse valorado por sus cualidades o logros.",
+  "opciones": [
+   "Siempre",
+   "Frecuentemente",
+   "A veces",
+   "Rara vez",
+   "Nunca"
+  ],
+  "obligatoria": true
+ },
+ {
+  "n": 5,
+  "tipo": "FlowFormMultipleChoiceType",
+  "texto": "Le cuesta aceptar críticas, y tiende a desacreditar o ignorar a quien las expresa.",
+  "opciones": [
+   "Siempre",
+   "Frecuentemente",
+   "A veces",
+   "Rara vez",
+   "Nunca"
+  ],
+  "obligatoria": true
+ },
+ {
+  "n": 6,
+  "tipo": "FlowFormMultipleChoiceType",
+  "texto": "Suele pensar que sus opiniones o decisiones son más acertadas o valiosas que las de los demás.",
+  "opciones": [
+   "Siempre",
+   "Frecuentemente",
+   "A veces",
+   "Rara vez",
+   "Nunca"
+  ],
+  "obligatoria": true
+ },
+ {
+  "n": 7,
+  "tipo": "FlowFormMultipleChoiceType",
+  "texto": "Le cuesta ponerse en el lugar de los demás y captar cómo se sienten emocionalmente en una situación.",
+  "opciones": [
+   "Siempre",
+   "Frecuentemente",
+   "A veces",
+   "Rara vez",
+   "Nunca"
+  ],
+  "obligatoria": true
+ },
+ {
+  "n": 8,
+  "tipo": "FlowFormMultipleChoiceType",
+  "texto": "Utiliza la persuasión, el enfado o la presión emocional para conseguir lo que desea.",
+  "opciones": [
+   "Siempre",
+   "Frecuentemente",
+   "A veces",
+   "Rara vez",
+   "Nunca"
+  ],
+  "obligatoria": true
+ },
+ {
+  "n": 9,
+  "tipo": "FlowFormMultipleChoiceType",
+  "texto": "Ante opiniones o creencias distintas, tiende a descartar el punto de vista de la otra persona.",
+  "opciones": [
+   "Nunca",
+   "Rara vez",
+   "A veces",
+   "Frecuentemente",
+   "Siempre"
+  ],
+  "obligatoria": true
+ },
+ {
+  "n": 10,
+  "tipo": "FlowFormMultipleChoiceType",
+  "texto": "Manifiesta que las personas de su entorno no reconocen del todo su verdadero potencial o valor.",
+  "opciones": [
+   "Siempre",
+   "Frecuentemente",
+   "A veces",
+   "Rara vez",
+   "Nunca"
+  ],
+  "obligatoria": true
+ },
+ {
+  "n": 11,
+  "tipo": "FlowFormMultipleChoiceType",
+  "texto": "No se alegra cuando alguien cercano logra algo importante o le sucede algo positivo.",
+  "opciones": [
+   "Nunca",
+   "Rara vez",
+   "A veces",
+   "Frecuentemente",
+   "Siempre"
+  ],
+  "obligatoria": true
+ },
+ {
+  "n": 12,
+  "tipo": "FlowFormMultipleChoiceType",
+  "texto": "Cuando se siente herido o frustrado, tiende a cerrarse emocionalmente o distanciarse de los demás.",
+  "opciones": [
+   "Siempre",
+   "Frecuentemente",
+   "A veces",
+   "Rara vez",
+   "Nunca"
+  ],
+  "obligatoria": true
+ },
+ {
+  "n": 13,
+  "tipo": "FlowFormMultipleChoiceType",
+  "texto": "Suele compararse con otros para medir si está a la altura o vale más.",
+  "opciones": [
+   "Siempre",
+   "Frecuentemente",
+   "A veces",
+   "Rara vez",
+   "Nunca"
+  ],
+  "obligatoria": true
+ },
+ {
+  "n": 14,
+  "tipo": "FlowFormMultipleChoiceType",
+  "texto": "A veces pasa de sentirse muy capaz y seguro de sí mismo a venirse abajo y sentirse insuficiente, más de lo que le gustaría admitir.",
+  "opciones": [
+   "Siempre",
+   "Frecuentemente",
+   "A veces",
+   "Rara vez",
+   "Nunca"
+  ],
+  "obligatoria": true
+ },
+ {
+  "n": 15,
+  "tipo": "FlowFormMultipleChoiceType",
+  "texto": "Cuando siente que no recibe reconocimiento, le cuesta sentirse bien consigo mismo, incluso si cree haber hecho las cosas bien.",
+  "opciones": [
+   "Siempre",
+   "Frecuentemente",
+   "A veces",
+   "Rara vez",
+   "Nunca"
+  ],
+  "obligatoria": true
+ },
+ {
+  "n": 16,
+  "tipo": "FlowFormMultipleChoiceType",
+  "texto": "Cuando alguien le lleva la contraria o le corrige, suele molestarse más de lo que esperaba.",
+  "opciones": [
+   "Siempre",
+   "Frecuentemente",
+   "A veces",
+   "Rara vez",
+   "Nunca"
+  ],
+  "obligatoria": true
+ },
+ {
+  "n": 17,
+  "tipo": "FlowFormTermsAndConditionType",
+  "texto": "Doy mi consentimiento para que los datos sean utilizados para enviar a mi email los resultados del test, contenido psicoeducativo y sobre sus servicios.",
+  "opciones": [
+   "Lo acepto"
+  ],
+  "obligatoria": true
+ },
+ {
+  "n": 18,
+  "tipo": "FlowFormTextType",
+  "texto": "Tu nombre",
+  "opciones": [],
+  "obligatoria": true
+ },
+ {
+  "n": 19,
+  "tipo": "FlowFormEmailType",
+  "texto": "Recibe los resultados en tu email",
+  "opciones": [],
+  "obligatoria": true
+ },
+ {
+  "n": 20,
+  "tipo": "FlowFormHiddenType",
+  "texto": "",
+  "opciones": [],
+  "obligatoria": null
+ }
+]
