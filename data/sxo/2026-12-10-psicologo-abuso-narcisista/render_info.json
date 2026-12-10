@@ -1,0 +1,177 @@
+{
+ "docH": 13897,
+ "vh": 903,
+ "ctas": [
+  {
+   "t": "Contar mi caso por WhatsApp",
+   "href": "https://api.whatsapp.com/send/?phone=34644735049&text=Hola%2C+he+le%C3%ADdo+la+p%C3%A1gina+sobre+abuso+narcisista+y+me+gustar%C3%ADa+contar+mi+situaci%C3%B3n.&type=phone_number&app_absent=0",
+   "y": 330,
+   "target": null
+  },
+  {
+   "t": "Hablar de lo que reconozco",
+   "href": "https://api.whatsapp.com/send/?phone=34644735049&text=Hola%2C+me+reconozco+en+varias+de+las+frases+de+la+p%C3%A1gina+sobre+abuso+narcisista+y+me+gustar%C3%ADa+hablar+contigo.&type=phone_number&app_absent=0",
+   "y": 4084,
+   "target": null
+  },
+  {
+   "t": "Consultar una duda antes de reservar",
+   "href": "https://api.whatsapp.com/send/?phone=34644735049&text=Hola%2C+quiero+reservar+una+primera+entrevista+sobre+abuso+narcisista+pero+tengo+una+duda+antes.&type=phone_number&app_absent=0",
+   "y": 12270,
+   "target": null
+  },
+  {
+   "t": "Quiero comenzar mi terapia",
+   "href": "https://api.whatsapp.com/send/?phone=34644735049&text=Hola%2C+he+le%C3%ADdo+la+p%C3%A1gina+sobre+abuso+narcisista+y+quiero+comenzar+mi+terapia.&type=phone_number&app_absent=0",
+   "y": 12566,
+   "target": null
+  },
+  {
+   "t": "Email",
+   "href": "mailto:contacto@hugofilippe.com",
+   "y": 13100,
+   "target": null
+  },
+  {
+   "t": "Whatsapp",
+   "href": "https://api.whatsapp.com/send/?phone=34644735049&text=Hola+Hugo%2C+me+pongo+en+contacto+contigo+porque+necesito+m%C3%A1s+informaci%C3%B3n+sobre...&type=phone_number&app_absent=0",
+   "y": 13100,
+   "target": "_blank"
+  }
+ ],
+ "h": [
+  {
+   "tag": "H1",
+   "t": "Psicólogo especialista en abuso narcisista · Terapia online",
+   "y": 104
+  },
+  {
+   "tag": "H2",
+   "t": "Qué es el abuso narcisista",
+   "y": 1270
+  },
+  {
+   "tag": "H2",
+   "t": "Seis situaciones frecuentes en consulta con víctimas de abuso narcisista",
+   "y": 2409
+  },
+  {
+   "tag": "H3",
+   "t": "Mi lectura desde el enfoque psicodinámico-relacional",
+   "y": 4275
+  },
+  {
+   "tag": "H2",
+   "t": "Quién atiende la consulta",
+   "y": 5314
+  },
+  {
+   "tag": "H2",
+   "t": "Adaptado a la situación personal",
+   "y": 6072
+  },
+  {
+   "tag": "H3",
+   "t": "Cuando la relación continúa",
+   "y": 6249
+  },
+  {
+   "tag": "H3",
+   "t": "Tras una ruptura reciente",
+   "y": 6611
+  },
+  {
+   "tag": "H3",
+   "t": "Cuando la relación terminó hace tiempo y sigue pesando",
+   "y": 7228
+  },
+  {
+   "tag": "H2",
+   "t": "Cómo se trabaja la terapia para el abuso narcisista online",
+   "y": 7700
+  },
+  {
+   "tag": "H3",
+   "t": "Evaluación y reconstrucción del patrón relacional",
+   "y": 7904
+  },
+  {
+   "tag": "H3",
+   "t": "Revisión de creencias y expectativas sobre la relación",
+   "y": 8308
+  },
+  {
+   "tag": "H3",
+   "t": "Procesamiento de la pérdida",
+   "y": 8635
+  },
+  {
+   "tag": "H3",
+   "t": "Revisión de la historia relacional y consolidación",
+   "y": 8840
+  },
+  {
+   "tag": "H2",
+   "t": "Lo que cuentan quienes ya pasaron por aquí",
+   "y": 9266
+  },
+  {
+   "tag": "H2",
+   "t": "Dudas frecuentes sobre la terapia para el abuso narcisista",
+   "y": 10237
+  },
+  {
+   "tag": "H3",
+   "t": "¿Cuánto cuesta la terapia y cuánto dura cada sesión?",
+   "y": 10341
+  },
+  {
+   "tag": "H3",
+   "t": "¿Qué especialista trata el abuso narcisista?",
+   "y": 10603
+  },
+  {
+   "tag": "H3",
+   "t": "¿Qué tipo de trauma produce el abuso narcisista?",
+   "y": 10695
+  },
+  {
+   "tag": "H3",
+   "t": "¿Qué terapia se recomienda para las víctimas de abuso narcisista?",
+   "y": 10786
+  },
+  {
+   "tag": "H3",
+   "t": "¿Puedo hacer la terapia desde Latinoamérica?",
+   "y": 10878
+  },
+  {
+   "tag": "H3",
+   "t": "¿Es confidencial la terapia online?",
+   "y": 10979
+  },
+  {
+   "tag": "H3",
+   "t": "¿Y si me cuesta hablar o me bloqueo en la primera sesión?",
+   "y": 11058
+  },
+  {
+   "tag": "H2",
+   "t": "Reservar la primera entrevista online",
+   "y": 11249
+  }
+ ],
+ "iframes": [
+  {
+   "src": "https://tidycal.com/hugofilippe/primera-entrevista?embed=1",
+   "y": 11548,
+   "h": 700
+  }
+ ],
+ "forms": [],
+ "precio": [
+  "Cada sesión cuesta 75 € y dura 50 minutos. La primera entrevista tiene ese mismo precio y esa misma dur",
+  "75 €sesión de 50 minutos"
+ ],
+ "fold": "Ir al contenido\nPsicólogo especialista en abuso narcisista · Terapia online\n\nIntervención profesional para deshacer el vínculo traumático del abuso narcisista y recuperar la estabilidad emocional.\n\nContar mi caso por WhatsApp\n5/5 en Google y Doctoralia\n★★★★★ Valoración de pacientes\nPsicólogo sanitario colegiado\nHabilitación verificable en el colegio\nEn consulta desde 2013\nTrauma relacional y abuso narcisista\nSesiones seguras, 100 % online\nPor Google Meet, desde cualquier país\n\nDEFINICIÓN CLÍNICA\n\nQué es el abuso narcisista\n\nEl abuso narcisista es un patrón de violencia psicológica sostenida en el tiempo, en el que una persona con rasgos narcisistas ejerce poder sobre otra mediante menosprecio, manipulación, control e intimidación, alternados con momentos de afecto. Esa alternancia impide verlo desde dentro y daña la confianza en la propia percepción.\n\n«Abuso narcisista» nombra un patrón "
+}
