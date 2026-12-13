@@ -1,0 +1,274 @@
+[
+ {
+  "url": "https://hugofilippe.com/author/hg-filippegmail-com/",
+  "status": 200,
+  "final": "https://hugofilippe.com/",
+  "redirects": 1,
+  "robots": "index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1",
+  "xrobots": null,
+  "canonical": "https://hugofilippe.com/",
+  "n_sources": 56,
+  "sources": [
+   "https://hugofilippe.com/20-rasgos-narcisista/",
+   "https://hugofilippe.com/7-valiosas-caracteristicas-de-la-psicoterapia-online/",
+   "https://hugofilippe.com/abuso-narcisista/",
+   "https://hugofilippe.com/ansiedad-y-depresion/",
+   "https://hugofilippe.com/blog/"
+  ]
+ },
+ {
+  "url": "https://hugofilippe.com/blog/page/5/",
+  "status": 200,
+  "final": "https://hugofilippe.com/blog/page/5/",
+  "redirects": 0,
+  "robots": "index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1",
+  "xrobots": null,
+  "canonical": "https://hugofilippe.com/blog/page/5/",
+  "n_sources": 1,
+  "sources": [
+   "https://hugofilippe.com/blog/"
+  ]
+ },
+ {
+  "url": "https://hugofilippe.com/como-castigan-los-narcisistas-guia-definitiva-para-identificarlo/",
+  "status": 200,
+  "final": "https://hugofilippe.com/como-castigan-los-narcisistas/",
+  "redirects": 1,
+  "robots": "index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1",
+  "xrobots": null,
+  "canonical": "https://hugofilippe.com/como-castigan-los-narcisistas/",
+  "n_sources": 75,
+  "sources": [
+   "https://hugofilippe.com/",
+   "https://hugofilippe.com/20-rasgos-narcisista/",
+   "https://hugofilippe.com/7-valiosas-caracteristicas-de-la-psicoterapia-online/",
+   "https://hugofilippe.com/abuso-narcisista/",
+   "https://hugofilippe.com/ansiedad-y-depresion/"
+  ]
+ },
+ {
+  "url": "https://hugofilippe.com/blog/page/2/",
+  "status": 200,
+  "final": "https://hugofilippe.com/blog/page/2/",
+  "redirects": 0,
+  "robots": "index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1",
+  "xrobots": null,
+  "canonical": "https://hugofilippe.com/blog/page/2/",
+  "n_sources": 1,
+  "sources": [
+   "https://hugofilippe.com/blog/"
+  ]
+ },
+ {
+  "url": "https://hugofilippe.com/el-estres-todo-lo-que-necesitas-saber-para-identificarlo/",
+  "status": 200,
+  "final": "https://hugofilippe.com/como-saber-si-estoy-estresado/",
+  "redirects": 1,
+  "robots": "index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1",
+  "xrobots": null,
+  "canonical": "https://hugofilippe.com/como-saber-si-estoy-estresado/",
+  "n_sources": 3,
+  "sources": [
+   "https://hugofilippe.com/la-disociacion-de-la-realidad/",
+   "https://hugofilippe.com/las-heridas-de-la-infancia-el-trauma-y-su-huella/",
+   "https://hugofilippe.com/vacio-emocional-y-anhedonia-el-abatimiento-de-la-vida/"
+  ]
+ },
+ {
+  "url": "https://hugofilippe.com/test-de-narcisismo/?utm_source=post-que-busca-un-narcisista-en-una-mujer&amp;utm_medium=banner3&amp;utm_campaign=test-narcisismo",
+  "status": 200,
+  "final": "https://hugofilippe.com/test-de-narcisismo/?utm_source=post-que-busca-un-narcisista-en-una-mujer&amp;utm_medium=banner3&amp;utm_campaign=test-narcisismo",
+  "redirects": 0,
+  "robots": "index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1",
+  "xrobots": null,
+  "canonical": "https://hugofilippe.com/test-de-narcisismo/",
+  "n_sources": 1,
+  "sources": [
+   "https://hugofilippe.com/que-busca-un-narcisista-en-una-mujer/"
+  ]
+ },
+ {
+  "url": "https://hugofilippe.com/test-de-narcisismo/?utm_source=post-que-busca-un-narcisista-en-una-mujer&amp;utm_medium=banner2&amp;utm_campaign=test-narcisismo",
+  "status": 200,
+  "final": "https://hugofilippe.com/test-de-narcisismo/?utm_source=post-que-busca-un-narcisista-en-una-mujer&amp;utm_medium=banner2&amp;utm_campaign=test-narcisismo",
+  "redirects": 0,
+  "robots": "index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1",
+  "xrobots": null,
+  "canonical": "https://hugofilippe.com/test-de-narcisismo/",
+  "n_sources": 1,
+  "sources": [
+   "https://hugofilippe.com/que-busca-un-narcisista-en-una-mujer/"
+  ]
+ },
+ {
+  "url": "https://hugofilippe.com/test-de-narcisismo/?utm_source=post-abuso-narcisista&amp;utm_medium=banner1&amp;utm_campaign=test-narcisismo",
+  "status": 200,
+  "final": "https://hugofilippe.com/test-de-narcisismo/?utm_source=post-abuso-narcisista&amp;utm_medium=banner1&amp;utm_campaign=test-narcisismo",
+  "redirects": 0,
+  "robots": "index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1",
+  "xrobots": null,
+  "canonical": "https://hugofilippe.com/test-de-narcisismo/",
+  "n_sources": 1,
+  "sources": [
+   "https://hugofilippe.com/abuso-narcisista/"
+  ]
+ },
+ {
+  "url": "https://hugofilippe.com/test-de-narcisismo/?utm_source=post-abuso-narcisista&amp;utm_medium=banner3&amp;utm_campaign=test-narcisismo",
+  "status": 200,
+  "final": "https://hugofilippe.com/test-de-narcisismo/?utm_source=post-abuso-narcisista&amp;utm_medium=banner3&amp;utm_campaign=test-narcisismo",
+  "redirects": 0,
+  "robots": "index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1",
+  "xrobots": null,
+  "canonical": "https://hugofilippe.com/test-de-narcisismo/",
+  "n_sources": 1,
+  "sources": [
+   "https://hugofilippe.com/abuso-narcisista/"
+  ]
+ },
+ {
+  "url": "https://hugofilippe.com/test-de-narcisismo/?utm_source=post-narcisista-encubierto&amp;utm_medium=banner1&amp;utm_campaign=test-narcisismo",
+  "status": 200,
+  "final": "https://hugofilippe.com/test-de-narcisismo/?utm_source=post-narcisista-encubierto&amp;utm_medium=banner1&amp;utm_campaign=test-narcisismo",
+  "redirects": 0,
+  "robots": "index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1",
+  "xrobots": null,
+  "canonical": "https://hugofilippe.com/test-de-narcisismo/",
+  "n_sources": 1,
+  "sources": [
+   "https://hugofilippe.com/narcisista-encubierto/"
+  ]
+ },
+ {
+  "url": "https://hugofilippe.com/test-mi-pareja-es-narcisista//?utm_source=post-narcisista-en-relacion&amp;utm_medium=banner1&amp;utm_campaign=test-narcisismo%22",
+  "status": 200,
+  "final": "https://hugofilippe.com/test-mi-pareja-es-narcisista/?utm_source=post-narcisista-en-relacion&amp;utm_medium=banner1&amp;utm_campaign=test-narcisismo%22",
+  "redirects": 1,
+  "robots": "index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1",
+  "xrobots": null,
+  "canonical": "https://hugofilippe.com/test-mi-pareja-es-narcisista/",
+  "n_sources": 1,
+  "sources": [
+   "https://hugofilippe.com/narcisista-en-una-relacion/"
+  ]
+ },
+ {
+  "url": "https://hugofilippe.com/test-de-narcisismo/?utm_source=post-mujer-narcisista&amp;utm_medium=banner3&amp;utm_campaign=test-narcisismo",
+  "status": 200,
+  "final": "https://hugofilippe.com/test-de-narcisismo/?utm_source=post-mujer-narcisista&amp;utm_medium=banner3&amp;utm_campaign=test-narcisismo",
+  "redirects": 0,
+  "robots": "index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1",
+  "xrobots": null,
+  "canonical": "https://hugofilippe.com/test-de-narcisismo/",
+  "n_sources": 1,
+  "sources": [
+   "https://hugofilippe.com/mujer-narcisista/"
+  ]
+ },
+ {
+  "url": "https://hugofilippe.com/test-de-narcisismo/?utm_source=post-mujer-narcisista&amp;utm_medium=banner1&amp;utm_campaign=test-narcisismo",
+  "status": 200,
+  "final": "https://hugofilippe.com/test-de-narcisismo/?utm_source=post-mujer-narcisista&amp;utm_medium=banner1&amp;utm_campaign=test-narcisismo",
+  "redirects": 0,
+  "robots": "index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1",
+  "xrobots": null,
+  "canonical": "https://hugofilippe.com/test-de-narcisismo/",
+  "n_sources": 1,
+  "sources": [
+   "https://hugofilippe.com/mujer-narcisista/"
+  ]
+ },
+ {
+  "url": "https://hugofilippe.com/test-de-narcisismo/?utm_source=post-como-castigan-los-narcisistas&amp;utm_medium=banner3&amp;utm_campaign=test-narcisismo",
+  "status": 200,
+  "final": "https://hugofilippe.com/test-de-narcisismo/?utm_source=post-como-castigan-los-narcisistas&amp;utm_medium=banner3&amp;utm_campaign=test-narcisismo",
+  "redirects": 0,
+  "robots": "index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1",
+  "xrobots": null,
+  "canonical": "https://hugofilippe.com/test-de-narcisismo/",
+  "n_sources": 1,
+  "sources": [
+   "https://hugofilippe.com/como-castigan-los-narcisistas/"
+  ]
+ },
+ {
+  "url": "https://hugofilippe.com/test-de-narcisismo/?utm_source=post-como-castigan-los-narcisistas&amp;utm_medium=banner1&amp;utm_campaign=test-narcisismo",
+  "status": 200,
+  "final": "https://hugofilippe.com/test-de-narcisismo/?utm_source=post-como-castigan-los-narcisistas&amp;utm_medium=banner1&amp;utm_campaign=test-narcisismo",
+  "redirects": 0,
+  "robots": "index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1",
+  "xrobots": null,
+  "canonical": "https://hugofilippe.com/test-de-narcisismo/",
+  "n_sources": 1,
+  "sources": [
+   "https://hugofilippe.com/como-castigan-los-narcisistas/"
+  ]
+ },
+ {
+  "url": "https://hugofilippe.com/herida-de-abandono/",
+  "status": 404,
+  "final": "https://hugofilippe.com/herida-de-abandono/",
+  "redirects": 0,
+  "robots": "noindex, follow",
+  "xrobots": null,
+  "canonical": null,
+  "n_sources": 1,
+  "sources": [
+   "https://hugofilippe.com/terapia-para-traumas/"
+  ]
+ },
+ {
+  "url": "https://hugofilippe.com/politica-privacidad/",
+  "status": 200,
+  "final": "https://hugofilippe.com/aviso-legal/",
+  "redirects": 1,
+  "robots": "index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1",
+  "xrobots": null,
+  "canonical": "https://hugofilippe.com/aviso-legal/",
+  "n_sources": 3,
+  "sources": [
+   "https://hugofilippe.com/lista-privada/",
+   "https://hugofilippe.com/test-de-narcisismo/",
+   "https://hugofilippe.com/test-mi-pareja-es-narcisista/"
+  ]
+ },
+ {
+  "url": "https://hugofilippe.com/psicologo-abuso-narcisista/[ENLACE LANDING RASGOS NARCISISTAS]",
+  "status": 0,
+  "final": "https://hugofilippe.com/psicologo-abuso-narcisista/[ENLACE LANDING RASGOS NARCISISTAS]",
+  "redirects": 0,
+  "robots": null,
+  "xrobots": null,
+  "canonical": null,
+  "n_sources": 1,
+  "sources": [
+   "https://hugofilippe.com/psicologo-abuso-narcisista/"
+  ]
+ },
+ {
+  "url": "https://hugofilippe.com/narcisismo/page/2/",
+  "status": 200,
+  "final": "https://hugofilippe.com/narcisismo/page/2/",
+  "redirects": 0,
+  "robots": "index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1",
+  "xrobots": null,
+  "canonical": "https://hugofilippe.com/narcisismo/page/2/",
+  "n_sources": 1,
+  "sources": [
+   "https://hugofilippe.com/narcisismo/"
+  ]
+ },
+ {
+  "url": "https://www.hugofilippe.com/sobre-mi/",
+  "status": 0,
+  "final": "https://www.hugofilippe.com/sobre-mi/",
+  "redirects": 0,
+  "robots": null,
+  "xrobots": null,
+  "canonical": null,
+  "n_sources": 1,
+  "sources": [
+   "https://hugofilippe.com/terapia-psicodinamica/"
+  ]
+ }
+]
